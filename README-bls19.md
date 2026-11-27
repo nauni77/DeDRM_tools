@@ -83,8 +83,12 @@ chmod 755 DeDRM_plugin/ineptpdf.py
   
 ## change history
 
-### 0.1.x
+### 0.1.1
 
 - add mise support
 - add gitversion support (include plugin)
 - update dependencies
+
+### 0.1.0
+
+- first working release with poetry and pipx support
