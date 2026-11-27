@@ -83,8 +83,9 @@ chmod 755 DeDRM_plugin/ineptpdf.py
   
 ## change history
 
-### 0.1.x
+### 10.1.x
 
+- switch releases to 10.1.x because of existing tags in the original project.
 - add GitVersion.yml configuration file to project
 
 ### 0.1.1
