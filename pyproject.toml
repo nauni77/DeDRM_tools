@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "dedrm-tools"
-version = "0.1.0"
+version = "0.0.0-dev"
 description = ""
 authors = ["Oliver Wagner <oliver@wagner-www.de>"]
 readme = "README.md"
@@ -8,11 +8,11 @@ packages = [{include = "DeDRM_plugin"}]
 
 [tool.poetry.dependencies]
 python = "^3.13"
-pycryptodomex = "^3.22.0"
+pycryptodomex = "^3.24.2"
 defusedxml = "^0.7.1"
-lxml = "^5.3.2"
-pyopenssl = "^25.0.0"
-typer = "^0.15.2"
+lxml = "^5.4.0"
+pyopenssl = "^25.3.0"
+typer = "^0.15.4"
 
 [tool.poetry.scripts]
 decryptEPUB = "DeDRM_plugin.ineptepub:app"
@@ -21,3 +21,8 @@ decryptPDF = "DeDRM_plugin.ineptpdf:app"
 [build-system]
 requires = ["poetry-core"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.requires-plugins]
+poethepoet = { version = "^0.48.0", extras = ["poetry_plugin"] }
+poetry-plugin-up = { version = "^0.9.0", extras = ["poetry_plugin"] }
+poetry-plugin-gitversion = { version = "^0.1.9", extras = ["poetry_plugin"] }

@@ -1,0 +1,4 @@
+[tools]
+gitversion = "7"
+poetry = "2"
+python = "3.13"

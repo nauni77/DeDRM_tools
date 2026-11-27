@@ -81,3 +81,10 @@ chmod 755 DeDRM_plugin/ineptpdf.py
 - If more people will need this it's very useful to create a property file to define the default options
   (`--output-direcectory` and `--userkey-file`).
   
+## change history
+
+### 0.1.x
+
+- add mise support
+- add gitversion support (include plugin)
+- update dependencies
