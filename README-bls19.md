@@ -83,6 +83,10 @@ chmod 755 DeDRM_plugin/ineptpdf.py
   
 ## change history
 
+### 10.1.x
+
+- ...
+
 ### 10.1.0
 
 - switch releases to 10.1.x because of existing tags in the original project.
