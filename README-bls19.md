@@ -83,6 +83,10 @@ chmod 755 DeDRM_plugin/ineptpdf.py
   
 ## change history
 
+### 0.1.x
+
+- add GitVersion.yml configuration file to project
+
 ### 0.1.1
 
 - add mise support
